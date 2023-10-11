@@ -12,6 +12,7 @@ TBD: Mention hardware platform you plan to use. Include additional detail about 
 TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 ### [Open Source Projects Used](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#open-source-projects-used)
 http://www.equalarea.com/paul/alsa-audio.html
+https://habr.com/en/articles/663352/
 
 
 TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
