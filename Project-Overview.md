@@ -5,7 +5,7 @@ This project attempts to perform real-time audio synthesis. The overall system s
 
 ### Target Build System
 
-TBD: Buildroot will be used as the buildsystem.
+Buildroot will be used as the build system. The buildroot-assignments-base repo will be used as a template and adapted to support my target hardware.
 
 ### Hardware Platform
 
