@@ -1,4 +1,4 @@
-### [Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#overview)
+### [Overview](https://github.com/cu-ecen-aeld/final-project-sgreene30/wiki#overview)
 
 This project attempts to perform real-time audio synthesis. The overall system shown below will play percussion sounds that are synthesized in response to inputs from pushbuttons. The synthesis must happen with reasonably low latency and must guarantee a reliable stream of audio data to avoid "glitches".
 
