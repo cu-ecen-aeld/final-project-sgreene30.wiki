@@ -1,44 +1,34 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 ### [Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#overview)
 
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project attempts to perform real-time audio synthesis. The overall system shown below will play percussion sounds that are synthesized in response to inputs from pushbuttons. The synthesis must happen with reasonably low latency and must guarantee a reliable stream of audio data to avoid "glitches".
+
 ### [Target Build System](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#target-build-system)
 
-TBD: Mention whether you plan to use buildroot or Yocto.
+TBD: Buildroot will be used as the buildsystem. 
+
 ### [Hardware Platform](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#hardware-platform)
 
-TBD: Mention hardware platform you plan to use. Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
+A Raspberry Pi Model 4 B will be used as the target hardware platform. Key components within the Pi are the audio jack output and GPIO that handle the momentary push button inputs. The course supports the Raspberry Pi Model 3 with the buildroot-assignments-base repository. To support a new model the defconfig was updated in the shared.sh file and the custom mods in the base_external/configs/aesd_rpi_defconfig was updated to point to RPi4 hardware.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
 ### [Open Source Projects Used](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#open-source-projects-used)
-http://www.equalarea.com/paul/alsa-audio.html
-https://habr.com/en/articles/663352/
+https://www.portaudio.com/ - A cross platform Audio I/O library
+https://alsa-project.org/wiki/Main_Page - Lower Level dependency of portaudio and configured in Buildroot
+https://github.com/electro-smith/DaisySP - Audio DSP Library
 
-
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
 ### [Previously Discussed Content](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#previously-discussed-content)
 
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The course content used for the course will largely be adapting the buildroot-assignments-base repository and all of the lessons covering its use to support my hardware platform. 
 ### [New Content](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#new-content)
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+There is a real-time element to the project. Audio samples have to be provided to the hardware in a timely manner and no lapse in samples is allowed. The callback and buffering mechanisms, efficient dsp algorithms, and potentially concepts from the Real Time Embedded course such as real-time POSIX extensions will be employed to meet timing requirements reliably. 
+
 ### [Shared Material](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#shared-material)
 
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+No team-mates or previous projects are leveraged
+
 ### [Source Code Organization](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#source-code-organization)
 
-TBD: Modify the content below:
+Application and Buildroot Source is hosted here: https://github.com/cu-ecen-aeld/final-project-sgreene30
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-### [Group Overview](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#group-overview)
-
-TBD: Fill in this section for group projects, delete it for individual projects
-### [Team project members:](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#team-project-members)
-
-TBD: list members. List high level role in the project for each member
 ### [Schedule Page](https://github.com/cu-ecen-aeld/final-project-assignment-dwalkes/wiki/Project-Overview#schedule-page)
 TBD: Include link to shared schedule wiki page below.
