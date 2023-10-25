@@ -3,7 +3,7 @@ This project attempts to perform real-time audio synthesis. The overall system s
 
 ### Target Build System
 
-TBD: Buildroot will be used as the buildsystem. 
+TBD: Buildroot will be used as the buildsystem.
 
 ### Hardware Platform
 
@@ -17,6 +17,9 @@ A Raspberry Pi Model 4 B will be used as the target hardware platform. Key compo
 ### Previously Discussed Content
 
 The course content used for the course will largely be adapting the buildroot-assignments-base repository and all of the lessons covering its use to support my hardware platform. 
+
+https://github.com/cu-ecen-aeld/buildroot-assignments-base
+
 ### New Content
 
 There is a real-time element to the project. Audio samples have to be provided to the hardware in a timely manner and no lapse in samples is allowed. The callback and buffering mechanisms, efficient dsp algorithms, and potentially concepts from the Real Time Embedded course such as real-time POSIX extensions will be employed to meet timing requirements reliably. 
