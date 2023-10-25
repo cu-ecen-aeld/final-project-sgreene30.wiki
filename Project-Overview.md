@@ -6,7 +6,7 @@ This project attempts to perform real-time audio synthesis. The overall system s
 
 TBD: Buildroot will be used as the buildsystem. 
 
-### [Hardware Platform](https://github.com/cu-ecen-aeld/final-project-sgreene30/wiki#hardware-platform)
+### [Hardware Platform]
 
 A Raspberry Pi Model 4 B will be used as the target hardware platform. Key components within the Pi are the audio jack output and GPIO that handle the momentary push button inputs. The course supports the Raspberry Pi Model 3 with the buildroot-assignments-base repository. To support a new model the defconfig was updated in the shared.sh file and the custom mods in the base_external/configs/aesd_rpi_defconfig was updated to point to RPi4 hardware.
 
