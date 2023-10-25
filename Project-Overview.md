@@ -9,6 +9,9 @@ TBD: Buildroot will be used as the buildsystem.
 
 A Raspberry Pi Model 4 B will be used as the target hardware platform. Key components within the Pi are the audio jack output and GPIO that handle the momentary push button inputs. The course supports the Raspberry Pi Model 3 with the buildroot-assignments-base repository. To support a new model the defconfig was updated in the shared.sh file and the custom mods in the base_external/configs/aesd_rpi_defconfig was updated to point to RPi4 hardware.
 
+![image](https://github.com/cu-ecen-aeld/final-project-sgreene30/assets/48361377/d349e981-5cc8-4b95-8579-77f963f5483f)
+
+
 ### Open Source Projects Used
 * https://www.portaudio.com/ - A cross platform Audio I/O library
 * https://alsa-project.org/wiki/Main_Page - Lower Level dependency of portaudio and configured in Buildroot
