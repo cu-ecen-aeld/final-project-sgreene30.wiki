@@ -1,6 +1,8 @@
 ### Overview
 This project attempts to perform real-time audio synthesis. The overall system shown below will play percussion sounds that are synthesized in response to inputs from pushbuttons. The synthesis must happen with reasonably low latency and must guarantee a reliable stream of audio data to avoid "glitches".
 
+![image](https://github.com/cu-ecen-aeld/final-project-sgreene30/assets/48361377/fa25457f-3844-4d1e-9189-ee0a36233507)
+
 ### Target Build System
 
 TBD: Buildroot will be used as the buildsystem.
