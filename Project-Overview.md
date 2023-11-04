@@ -34,7 +34,8 @@ No team-mates or previous projects are leveraged
 
 ### Source Code Organization
 
-Application and Buildroot Source is hosted here: https://github.com/cu-ecen-aeld/final-project-sgreene30
+Application is hosted here:https://github.com/sgreene30/final-project-assignment-sgreene30 
+Buildroot Source is hosted here: https://github.com/cu-ecen-aeld/final-project-sgreene30
 
 ### Schedule Page
 https://github.com/users/sgreene30/projects/1/views/1?groupedBy%5BcolumnId%5D=62514784
