@@ -18,6 +18,9 @@ A Raspberry Pi Model 4 B will be used as the target hardware platform. Key compo
 * https://alsa-project.org/wiki/Main_Page - Lower Level dependency of portaudio and configured in Buildroot
 * https://github.com/electro-smith/DaisySP - Audio DSP Library
 
+### Helpful Resources
+* https://www.mythtv.org/wiki/Using_ALSA's_speaker-test_utility#Selecting_the_proper_output_device
+
 ### Previously Discussed Content
 
 The course content used for the course will largely be adapting the buildroot-assignments-base repository and all of the lessons covering its use to support my hardware platform. 
