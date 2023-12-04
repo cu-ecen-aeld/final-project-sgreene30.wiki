@@ -11,7 +11,7 @@ Buildroot will be used as the build system. The buildroot-assignments-base repo 
 
 A Raspberry Pi Model 4 B will be used as the target hardware platform. Key components within the Pi are the audio jack output and GPIO that handle the momentary push button inputs. The course supports the Raspberry Pi Model 3 with the buildroot-assignments-base repository. To support a new model the defconfig was updated in the shared.sh file and the custom mods in the base_external/configs/aesd_rpi_defconfig was updated to point to RPi4 hardware.
 
-The GPIO inputs are on header pins 11 and 13 and which are configured with pullup resistors. When 
+The GPIO inputs are on header pins 11 and 13 and which are configured with pullup resistors.
 
 ![image](https://github.com/cu-ecen-aeld/final-project-sgreene30/assets/48361377/5407bcca-ebab-49c1-93ae-c1535aa82c54)
 
