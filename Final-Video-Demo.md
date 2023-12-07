@@ -11,25 +11,25 @@ A summary of my contributions are:
 The project overview can be found here: https://github.com/cu-ecen-aeld/final-project-sgreene30/wiki/Project-Overview
 
 ## The video demonstrates:
-*https://youtu.be/ULMcoDW1_J8
-*Device Boot
-*Synthesis Demo
+* https://youtu.be/ULMcoDW1_J8
+* Device Boot
+* Synthesis Demo
 
 
 ## Challenges
 
 My most difficult challenge when implementing this project were:
 
-*Setting up cross compilation for my source and dependencies was by far the biggest challenge. Every dependency that I used had issues with linking or with the assembler not supporting certain operations on the target platform. The linking issues stemmed from some inherent 
+* Setting up cross compilation for my source and dependencies was by far the biggest challenge. Every dependency that I used had issues with linking or with the assembler not supporting certain operations on the target platform. The linking issues stemmed from some inherent 
 
-*Researching and understanding audio on Linux
+* Researching and understanding audio on Linux
  
 
 ## Lessons Learned
 
 The most important topics I learned from this project were:
 
-*How the linking process works. Static vs dynamic linking and how to incorporate external libraries.
-*A more thorough understanding of the ins and outs of buildroot
-*Agile methodology can really help to organize and progress work.
+* How the linking process works. Static vs dynamic linking and how to incorporate external libraries.
+* A more thorough understanding of the ins and outs of buildroot
+* Agile methodology can really help to organize and progress work
     ...
