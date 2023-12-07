@@ -11,7 +11,7 @@ A summary of my contributions are:
 The project overview can be found here: https://github.com/cu-ecen-aeld/final-project-sgreene30/wiki/Project-Overview
 
 ## The video demonstrates:
-See <TODO: insert link to video>
+*https://youtu.be/ULMcoDW1_J8
 *Device Boot
 *Synthesis Demo
 
